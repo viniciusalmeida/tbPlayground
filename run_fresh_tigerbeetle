@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+rm -f ./example.tigerbeetle
+
+./tigerbeetle format --cluster=0 --replica=0 --replica-count=1 --development ./example.tigerbeetle
+./tigerbeetle start --addresses=3000 --development ./example.tigerbeetle

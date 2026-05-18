@@ -1,0 +1,16 @@
+{
+  "name": "tbplayground",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "tigerbeetle-node": "0.17.4",
+    "ulid": "^3.0.2"
+  }
+}
