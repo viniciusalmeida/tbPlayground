@@ -10,6 +10,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "crockford-base32": "^2.1.0",
     "tigerbeetle-node": "0.17.4",
     "ulid": "^3.0.2"
   }
